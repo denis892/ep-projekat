@@ -1,0 +1,267 @@
+https://webflow.com/templates/html/marmaris-website-template
+
+Breakpoitns
+1440
+991
+768
+568
+320
+
+container max-width - 1168(1440)   304(320)   
+--section-gutter:clamp(0.5rem, 11.429vw + -1.786rem, 8.5rem);
+--padding-block-section:clamp(3rem, 2.857vw + 2.429rem, 5rem);   5-3
+--gap-l:2rem;
+--gap-m:1.5rem;
+--gap-s:1rem;
+
+heading-h1:clamp(2.1rem, 2.714vw + 1.557rem, 4rem)  1.3
+heading-h2:clamp(1.8rem, 2.286vw + 1.343rem, 3.4rem)  1.3
+heading-h3:clamp(1.5rem, 1.714vw + 1.157rem, 2.7rem) 1.1
+heading-h4:clamp(1.25rem, 1.214vw + 1.007rem, 2.1rem) 1.4
+heading-h5:clamp(1.1rem, 0.286vw + 1.043rem, 1.3rem) 1.2
+heading-h6:clamp(1rem, 0.143vw + 0.971rem, 1.1rem)   1.2
+text-medium:clamp(1.1rem, 0.071vw + 1.086rem, 1.15rem)   1.3
+text-regular:1rem    1.3
+text-small:0.85rem   1.2
+
+
+Colors
+:root {
+  /* Primary */
+  --primary-100: #ffffff;
+  --primary-200: #ffffff;
+  --primary-400: #ffffff;
+  --primary: #ffffff;
+  --primary-600: #c9c9c9;
+  --primary-700: #636363;
+  --primary-800: #4a4a4a;
+
+  /* Secondary */
+  --secondary-100: #fbfaf9;
+  --secondary-200: #f8f5f3;
+  --secondary-400: #e8ded6;
+  --secondary: #dfd0c5;
+  --secondary-600: #b0a49c;
+  --secondary-700: #57514d;
+  --secondary-800: #413c39;
+
+  /* Tertiary */
+  --tertiary-100: #fef5ed;
+  --tertiary-200: #fddedc;
+  --tertiary-400: #f9be88;
+  --tertiary: #f7a457;
+  --tertiary-600: #c38245;
+  --tertiary-700: #604022;
+  --tertiary-800: #483019;
+
+  /* Quaternary */
+  --quaternary-100: #fcf0ec;
+  --quaternary-200: #f9e3da;
+  --quaternary-400: #ea9f81;
+  --quaternary: #e1784e;
+  --quaternary-600: #b25f3e;
+  --quaternary-700: #582f1e;
+  --quaternary-800: #412317;
+
+  /* Neutral */
+  --neutral-50: #ffffff;
+  --neutral-100: #f2f2f2;
+  --neutral-200: #dadad9;
+  --neutral-300: #cdc9c1;
+  --neutral-400: #b0aba2;
+  --neutral-500: #777269;
+  --neutral-600: #58544d;
+  --neutral-700: #3f3b34;
+  --neutral-800: #2a2721;
+  --neutral-900: #13120f;
+
+  /* Opacity (Light) */
+  --neutral-light-5: rgba(255,255,255,0.05);
+  --neutral-light-10: rgba(255,255,255,0.1);
+  --neutral-light-15: rgba(255,255,255,0.15);
+  --neutral-light-20: rgba(255,255,255,0.2);
+  --neutral-light-30: rgba(255,255,255,0.3);
+  --neutral-light-40: rgba(255,255,255,0.4);
+  --neutral-light-50: rgba(255,255,255,0.5);
+  --neutral-light-60: rgba(255,255,255,0.6);
+
+  /* Opacity (Dark) */
+  --neutral-dark-5: rgba(0,0,0,0.05);
+  --neutral-dark-10: rgba(0,0,0,0.1);
+  --neutral-dark-15: rgba(0,0,0,0.15);
+  --neutral-dark-20: rgba(0,0,0,0.2);
+  --neutral-dark-30: rgba(0,0,0,0.3);
+  --neutral-dark-40: rgba(0,0,0,0.4);
+  --neutral-dark-50: rgba(0,0,0,0.5);
+  --neutral-dark-60: rgba(0,0,0,0.6);
+}
+
+ 
+  --grid-1: repeat(1, minmax(0, 1fr));
+  --grid-2: repeat(2, minmax(0, 1fr));
+  --grid-3: repeat(3, minmax(0, 1fr));
+  --grid-4: repeat(4, minmax(0, 1fr));
+  --grid-5: repeat(5, minmax(0, 1fr));
+  --grid-6: repeat(6, minmax(0, 1fr));
+  --grid-7: repeat(7, minmax(0, 1fr));
+  --grid-8: repeat(8, minmax(0, 1fr));
+  --grid-9: repeat(9, minmax(0, 1fr));
+  --grid-10: repeat(10, minmax(0, 1fr));
+  --grid-11: repeat(11, minmax(0, 1fr));
+  --grid-12: repeat(12, minmax(0, 1fr));
+
+
+    <header>
+        <div class="container">
+            <div class="main-nav">
+                <img src="icon/68ca91cf7cb2ecae6a6c6442_MarmarisWhite.svg" alt="">
+                <nav>
+
+                    <a href="#" class="text-regular">Home</a>
+                    <a href="#" class="text-regular">About</a>
+                    <a href="#" class="text-regular">Services</a>
+                    <a href="#" class="text-regular">Work</a>
+
+                </nav>
+
+                <div class="button-wrap">
+                    <div class="button-black">
+                        <a href="" class="button-black-content">Contact</a>
+                        <img src="icon/68cc1674af288fb692aabaac_Chevron Right Arrow (2).svg" alt="">
+                    </div>
+
+                    <div class="button-white">
+                        <a href="" class="button-white-content">Start Project</a>
+                        <img src="icon/68cc167cc31ddbd0dc6d5017_Chevron Right Arrow.svg" alt="">
+                    </div>
+                </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-text-wrap">
+                <h1>Transform Your Space with Interior Design</h1>
+                <div class="hero-text-down-wrap">
+                    <p class="text-medium">Elevate your home with bespoke interiors that blend elegance, functionality, and premium materials. Designed to fit your lifestyle.</p>
+                    <div class="button-white">
+                        <a href="" class="button-white-content">Start Project</a>
+                        <img src="icon/68cc167cc31ddbd0dc6d5017_Chevron Right Arrow.svg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+header{
+    background-color: #13120f;
+    color: white;
+    position: sticky;
+    top: 0rem;
+    padding-inline: var(--section-gutter);
+}
+
+header .main-nav img{
+    height: 1.5rem;
+    width: auto;
+}
+
+header .main-nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    min-height: 5rem;
+    align-items: center;
+}
+
+header .main-nav nav{
+    display: flex;
+    flex-direction: row;
+    gap: var(--gap-s);
+}
+
+.button-wrap{
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+header .main-nav .button-wrap .button-black{
+    padding: 0.75rem 1rem;
+    background-color: transparent;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+    font-weight: 500;
+}
+
+.button-white{
+    padding: 0.75rem 1rem;
+    background-color: white;
+    display: inline-flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    font-weight: 500;
+    color: #13120f;
+}
+
+.button-black img{
+    transition: 0.5s;
+}
+
+.button-white img{
+    transition: 0.5s;
+}
+
+.button-black:hover img{
+    transform: translateX(5px);
+}
+
+.button-white:hover img{
+    transform: translateX(5px);
+}
+
+header .main-nav nav a{
+    padding: 0.6rem 1rem;
+    transition: 0.6s;
+}
+
+header .main-nav nav a:hover{
+    background-color: var(--neutral-700);
+}
+
+
+.hero{
+    background-color: var(--neutral-900);
+    color: var(--neutral-100);
+}
+
+.hero .hero-text-wrap h1{
+    width: 20ch;
+}
+
+.hero .hero-text-wrap{
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-m);
+}
+
+.hero .hero-text-wrap .hero-text-down-wrap{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero .hero-text-wrap .hero-text-down-wrap p{
+    width: 50ch;
+    color: var(--neutral-light-60);
+}

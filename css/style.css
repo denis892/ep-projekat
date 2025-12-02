@@ -1,0 +1,205 @@
+:root {
+  --primary-100: #ffffff;
+  --primary-200: #ffffff;
+  --primary-400: #ffffff;
+  --primary: #ffffff;
+  --primary-600: #c9c9c9;
+  --primary-700: #636363;
+  --primary-800: #4a4a4a;
+
+  --secondary-100: #fbfaf9;
+  --secondary-200: #f8f5f3;
+  --secondary-400: #e8ded6;
+  --secondary: #dfd0c5;
+  --secondary-600: #b0a49c;
+  --secondary-700: #57514d;
+  --secondary-800: #413c39;
+
+  --tertiary-100: #fef5ed;
+  --tertiary-200: #fddedc;
+  --tertiary-400: #f9be88;
+  --tertiary: #f7a457;
+  --tertiary-600: #c38245;
+  --tertiary-700: #604022;
+  --tertiary-800: #483019;
+
+  --quaternary-100: #fcf0ec;
+  --quaternary-200: #f9e3da;
+  --quaternary-400: #ea9f81;
+  --quaternary: #e1784e;
+  --quaternary-600: #b25f3e;
+  --quaternary-700: #582f1e;
+  --quaternary-800: #412317;
+
+  --neutral-50: #ffffff;
+  --neutral-100: #f2f2f2;
+  --neutral-200: #dadad9;
+  --neutral-300: #cdc9c1;
+  --neutral-400: #b0aba2;
+  --neutral-500: #777269;
+  --neutral-600: #58544d;
+  --neutral-700: #3f3b34;
+  --neutral-800: #2a2721;
+  --neutral-900: #13120f;
+
+  --neutral-light-5: rgba(255,255,255,0.05);
+  --neutral-light-10: rgba(255,255,255,0.1);
+  --neutral-light-15: rgba(255,255,255,0.15);
+  --neutral-light-20: rgba(255,255,255,0.2);
+  --neutral-light-30: rgba(255,255,255,0.3);
+  --neutral-light-40: rgba(255,255,255,0.4);
+  --neutral-light-50: rgba(255,255,255,0.5);
+  --neutral-light-60: rgba(255,255,255,0.6);
+
+  --neutral-dark-5: rgba(0,0,0,0.05);
+  --neutral-dark-10: rgba(0,0,0,0.1);
+  --neutral-dark-15: rgba(0,0,0,0.15);
+  --neutral-dark-20: rgba(0,0,0,0.2);
+  --neutral-dark-30: rgba(0,0,0,0.3);
+  --neutral-dark-40: rgba(0,0,0,0.4);
+  --neutral-dark-50: rgba(0,0,0,0.5);
+  --neutral-dark-60: rgba(0,0,0,0.6);
+
+  /*tipografija*/
+ --h1-size: clamp(2.1rem, 2.714vw + 1.557rem, 4rem);
+  --h1-line: 1.3;
+
+  --h2-size: clamp(1.8rem, 2.286vw + 1.343rem, 3.4rem);
+  --h2-line: 1.3;
+
+  --h3-size: clamp(1.5rem, 1.714vw + 1.157rem, 2.7rem);
+  --h3-line: 1.1;
+
+  --h4-size: clamp(1.25rem, 1.214vw + 1.007rem, 2.1rem);
+  --h4-line: 1.4;
+
+  --h5-size: clamp(1.1rem, 0.286vw + 1.043rem, 1.3rem);
+  --h5-line: 1.2;
+
+  --h6-size: clamp(1rem, 0.143vw + 0.971rem, 1.1rem);
+  --h6-line: 1.2;
+
+
+  --text-medium-size: clamp(1.1rem, 0.071vw + 1.086rem, 1.15rem);
+  --text-medium-line: 1.3;
+
+  --text-regular-size: 1rem;
+  --text-regular-line: 1.3;
+
+  --text-small-size: 0.85rem;
+  --text-small-line: 1.2;
+
+
+    --section-gutter:clamp(0.5rem, 3.571vw + -0.214rem, 3rem);
+    --padding-block-section:clamp(3rem, 2.857vw + 2.429rem, 5rem); 
+    --gap-l:2rem;
+    --gap-m:1.5rem;
+    --gap-s:1rem;
+    --hero-height:clamp(19rem, 60.714vw + 6.857rem, 61.5rem);
+
+  --grid-1: repeat(1, minmax(0, 1fr));
+  --grid-2: repeat(2, minmax(0, 1fr));
+  --grid-3: repeat(3, minmax(0, 1fr));
+  --grid-4: repeat(4, minmax(0, 1fr));
+  --grid-5: repeat(5, minmax(0, 1fr));
+  --grid-6: repeat(6, minmax(0, 1fr));
+  --grid-7: repeat(7, minmax(0, 1fr));
+  --grid-8: repeat(8, minmax(0, 1fr));
+  --grid-9: repeat(9, minmax(0, 1fr));
+  --grid-10: repeat(10, minmax(0, 1fr));
+  --grid-11: repeat(11, minmax(0, 1fr));
+  --grid-12: repeat(12, minmax(0, 1fr));
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+section{
+    padding-block: var(--padding-block-section);
+    padding-inline: var(--section-gutter);
+    overflow-x: clip;
+}
+
+.container{
+    max-width: 1344px;
+    margin: auto;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+
+h1{
+    font-family: "Manrope", sans-serif;
+    font-size: var(--h1-size);
+    line-height: var(--h1-line);
+    font-weight: 400;
+}
+
+h2{
+    font-family: "Manrope", sans-serif;
+    font-size: var(--h2-size);
+    line-height: var(--h2-line);
+    font-weight: 400;
+}
+
+h3{
+    font-family: "Manrope", sans-serif;
+    font-size: var(--h3-size);
+    line-height: var(--h3-line);
+    font-weight: 400;
+}
+
+h4{
+    font-family: "Manrope", sans-serif;
+    font-size: var(--h4-size);
+    line-height: var(--h4-line);
+    font-weight: 400;
+}
+
+h5{
+    font-family: "Manrope", sans-serif;
+    font-size: var(--h5-size);
+    line-height: var(--h5-line);
+    font-weight: 400;
+}
+
+h6{
+    font-family: "Manrope", sans-serif;
+    font-size: var(--h6-size);
+    line-height: var(--h6-line);
+    font-weight: 400;
+}
+
+.text-regular{
+    font-family: "Lato", sans-serif;
+    font-size: var(--text-regular-size);
+    line-height: var(--text-regular-line);
+    font-weight: 400;
+}
+.text-medium{
+    font-family: "Lato", sans-serif;
+    font-size: var(--text-medium-size);
+    line-height: var(--text-medium-line);
+    font-weight: 400;
+}
+.text-small{
+    font-family: "Lato", sans-serif;
+    font-size: var(--text-small-size);
+    line-height: var(--text-small-line);
+    font-weight: 400;
+}
+
+
+
